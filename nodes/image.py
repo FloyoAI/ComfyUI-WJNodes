@@ -2192,14 +2192,12 @@ NODE_CLASS_MAPPINGS = {
     "Load_Image_From_Path": Load_Image_From_Path,
     "Save_Image_To_Path": Save_Image_To_Path,
     "Save_Image_Out": Save_Image_Out,
-    "Load_Image_Adv": Load_Image_Adv,
     "image_url_download": image_url_download,
     #WJNode/ImageEdit
     "invert_channel_adv": invert_channel_adv,
     "ListMerger": ListMerger,
     "Bilateral_Filter": Bilateral_Filter,
     "image_math": image_math,
-    "image_math_value": image_math_value,
     "Robust_Imager_Merge": Robust_Imager_Merge,
     #WJNode/ImageEdit/ratio
     "image_scale_pixel_v2": image_scale_pixel_v2,
@@ -2207,6 +2205,4 @@ NODE_CLASS_MAPPINGS = {
     "QwenImage_ratio": QwenImage_ratio,
     "ratio_selector": ratio_selector,
     #WJNode/ImageMath
-    "any_math": any_math,
-    "any_math_v2": any_math_v2,
 }
