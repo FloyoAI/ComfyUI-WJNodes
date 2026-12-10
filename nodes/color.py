@@ -801,12 +801,10 @@ class ColorData_HSV_Selection: #待开发
 
 NODE_CLASS_MAPPINGS = {
     #WJNode/Color
-    "load_color_config": load_color_config,
     "filter_DensePose_color": filter_DensePose_color,
     "color_segmentation": color_segmentation,
     "color_segmentation_v2": color_segmentation_v2,
 
-    "load_ColorName_config": load_ColorName_config,
     #"ColorData_HSV_Capture": ColorData_HSV_Capture,
     "Color_check_Name": Color_check_Name,
     "Color_Data_Break": Color_Data_Break,

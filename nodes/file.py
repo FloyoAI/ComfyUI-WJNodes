@@ -295,6 +295,3 @@ NODE_CLASS_MAPPINGS = {
     # "PrimitiveNode": PrimitiveNode1
     "Folder_Operations_CH": Folder_Operations_CH
 }
-
-if DelFile:
-    NODE_CLASS_MAPPINGS["del_file"] = del_file
